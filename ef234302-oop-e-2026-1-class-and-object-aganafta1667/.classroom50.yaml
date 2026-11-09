@@ -1,0 +1,12 @@
+schema: "classroom50/repo-config/v1"
+classroom: "ef234302-oop-e-2026"
+assignment: "1-class-and-object"
+owner:
+  username: "aganafta1667"
+  id: 240883052
+  accepted_at: "2026-09-16T02:36:06Z"
+source:
+  owner: "ricesky"
+  owner_id: 622846
+  repo: "oop-class-and-object-csharp-template"
+  branch: "main"

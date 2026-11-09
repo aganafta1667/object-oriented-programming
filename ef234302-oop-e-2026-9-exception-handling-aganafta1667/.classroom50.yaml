@@ -1,0 +1,12 @@
+schema: "classroom50/repo-config/v1"
+classroom: "ef234302-oop-e-2026"
+assignment: "9-exception-handling"
+owner:
+  username: "aganafta1667"
+  id: 240883052
+  accepted_at: "2026-10-20T07:24:21Z"
+source:
+  owner: "ricesky"
+  owner_id: 622846
+  repo: "oop-exception-handling-csharp-template"
+  branch: "main"

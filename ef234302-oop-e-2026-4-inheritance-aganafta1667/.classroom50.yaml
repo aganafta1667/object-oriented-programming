@@ -1,0 +1,12 @@
+schema: "classroom50/repo-config/v1"
+classroom: "ef234302-oop-e-2026"
+assignment: "4-inheritance"
+owner:
+  username: "aganafta1667"
+  id: 240883052
+  accepted_at: "2026-10-01T00:51:53Z"
+source:
+  owner: "ricesky"
+  owner_id: 622846
+  repo: "oop-inheritance-csharp-template"
+  branch: "main"
