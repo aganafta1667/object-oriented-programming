@@ -24,6 +24,9 @@
 | 9 | `ef234302-oop-e-2026-9-exception-handling-aganafta1667` | Exception, try-catch-finally, dan custom exception | [Buka Folder](./ef234302-oop-e-2026-9-exception-handling-aganafta1667/) |
 | 10 | `ef234302-oop-e-2026-10-mouse-event-handling-aganafta1667` | Event mouse pada Windows Forms | [Buka Folder](./ef234302-oop-e-2026-10-mouse-event-handling-aganafta1667/) |
 | 11 | `ef234302-oop-e-2026-11-keyboard-event-handling-aganafta1667` | Event keyboard, gerakan objek, dan enkapsulasi | [Buka Folder](./ef234302-oop-e-2026-11-keyboard-event-handling-aganafta1667/) |
+| 12 | `ef234302-oop-e-2026-12-catch-the-stars-aganafta1667` | Event keyboard, timer loop, dan deteksi tumbukan (Catch the Stars) | [Buka Folder](./ef234302-oop-e-2026-12-catch-the-stars-aganafta1667/) |
+| 13 | `ef234302-oop-e-2026-13-sprite-animation-aganafta1667` | Animasi sprite 4 arah dan rendering grafis Windows Forms | [Buka Folder](./ef234302-oop-e-2026-13-sprite-animation-aganafta1667/) |
+| 14 | `ef234302-oop-e-2026-14-form-navigation-aganafta1667` | Navigasi dan perpindahan antar form tanpa designer | [Buka Folder](./ef234302-oop-e-2026-14-form-navigation-aganafta1667/) |
 
 ---
 
@@ -122,6 +125,30 @@
 **Latihan:** Membuat objek `Box` yang dapat bergerak menggunakan tombol panah atau WASD dan berubah warna ketika tombol spasi ditekan. `MainForm` menangkap event `KeyDown` dan `KeyUp`, kemudian memperbarui posisi objek melalui timer.
 
 [Folder Tugas](./ef234302-oop-e-2026-11-keyboard-event-handling-aganafta1667/) 
+
+### 12. Catch the Stars
+
+**Konsep:** Mengimplementasikan event handler input keyboard, pergerakan objek dinamis dengan timer (`GameLoop`), serta logika deteksi tumbukan (collision detection) antar objek visual 2D.
+
+**Latihan:** Membangun game 2D "Catch the Stars" menggunakan Windows Forms tanpa designer, yang terdiri atas form `Sky`, objek `Basket` yang dapat digerakkan pemain ke kiri/kanan, dan objek `Star` yang jatuh berulang kali serta penambahan skor saat bintang berhasil ditangkap.
+
+[Folder Tugas](./ef234302-oop-e-2026-12-catch-the-stars-aganafta1667/)
+
+### 13. Sprite Animation
+
+**Konsep:** Animasi sprite menggunakan *sprite sheet*, pembaruan frame berkala berbasis timer interval, pemetaan arah gerak, serta rendering grafis pada Windows Forms.
+
+**Latihan:** Membuat game sederhana dengan karakter yang dapat bergerak dalam 4 arah (atas, bawah, kiri, kanan) dengan animasi sprite berjalan menggunakan sprite sheet serta penanganan batas form di `LevelForm`.
+
+[Folder Tugas](./ef234302-oop-e-2026-13-sprite-animation-aganafta1667/)
+
+### 14. Form Navigation
+
+**Konsep:** Navigasi, instansiasi, dan perpindahan antar form secara dinamis dalam aplikasi Windows Forms sepenuhnya melalui kode tanpa designer.
+
+**Latihan:** Membuat aplikasi multi-form yang terdiri atas form utama (`MainForm` / Main Menu) dengan tombol navigasi menuju form lain (seperti form level, pengaturan, atau bantuan), menampilkan form baru, serta menyembunyikan atau menutup form sebelumnya.
+
+[Folder Tugas](./ef234302-oop-e-2026-14-form-navigation-aganafta1667/) 
 
 ---
 
